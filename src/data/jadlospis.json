@@ -1,13 +1,13 @@
 {
-  "tytul": "Kolorowe Przedszkole - Jadłospis 23.11- 27.11.2026",
+  "tytul": "Kolorowe Przedszkole - Jadłospis 30.11- 04.12.2026",
   "tydzien": {
-    "od": "2026-11-23",
-    "do": "2026-11-27"
+    "od": "2026-11-30",
+    "do": "2026-12-04"
   },
   "dni": [
     {
       "dzien": "poniedziałek",
-      "data": "2026-11-23",
+      "data": "2026-11-30",
       "alergeny": [
         1,
         3,
@@ -17,7 +17,7 @@
     },
     {
       "dzien": "wtorek",
-      "data": "2026-11-24",
+      "data": "2026-12-01",
       "alergeny": [
         1,
         3,
@@ -27,7 +27,7 @@
     },
     {
       "dzien": "środa",
-      "data": "2026-11-25",
+      "data": "2026-12-02",
       "alergeny": [
         1,
         3,
@@ -37,17 +37,18 @@
     },
     {
       "dzien": "czwartek",
-      "data": "2026-11-26",
+      "data": "2026-12-03",
       "alergeny": [
         1,
         3,
+        4,
         7,
         9
       ]
     },
     {
       "dzien": "piątek",
-      "data": "2026-11-27",
+      "data": "2026-12-04",
       "alergeny": [
         1,
         3,
@@ -63,23 +64,23 @@
       "rodzaj": "sniadanie",
       "pozycje": [
         [
-          "Pieczywo żytnio-razowe z masłem, parówki z szynki, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, kiełbasa salami, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, serek śmietankowy, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, twarożek z rzodkiewką i szczypiorkiem, mix warzyw",
           "Herbata z cytryną, kakao naturalne"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, polędwica drobiowa, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, polędwica sopocka, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, jajko ugotowane na półtwardo/jajecznica, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, ser żółty/pasta rybna, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, szynka gotowana, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, filet z indyka, mix warzyw",
           "Herbata z cytryną"
         ]
       ]
@@ -89,19 +90,19 @@
       "rodzaj": "zupa",
       "pozycje": [
         [
-          "Pomidorowa z ryżem, zielenina"
+          "Rosół z makaronem, zielenina"
         ],
         [
-          "Ogórkowa, zielenina"
+          "Krem z brokułów, groszek ptysiowy, zielenina"
         ],
         [
-          "Barszcz czerwony, zielenina"
+          "Żurek z białą kiełbasą, zielenina"
         ],
         [
-          "Krupnik z kaszy jęczmiennej, zielenina"
+          "Jarzynowa, zielenina"
         ],
         [
-          "Krem z dyni, groszek ptysiowy, zielenina"
+          "Grochówka z grzankami domowymi, zielenina"
         ]
       ]
     },
@@ -110,23 +111,23 @@
       "rodzaj": "obiad",
       "pozycje": [
         [
-          "Nuggetsy z piersi kurczaka, kalafior gotowany, surówka z marchewki i jabłka, ziemniaki",
+          "Filet z kurczaka duszony, fasolka szparagowa, surówka z marchewki i jabłka, ziemniaki",
           "Woda z cytryną"
         ],
         [
-          "Bitki schabowe w sosie własnym, surówka z kapusty pekińskiej, kukurydzy i papryki, kasza gryczana",
+          "Pulpety drobiowo-wieprzowe w sosie koperkowym, mini marchewka z wody, ogórek kiszony, kasza pęczak",
           "Woda z cytryną"
         ],
         [
-          "Pierogi leniwe z sosem jogurtowo-waniliowym, marchewka i kalarepa do chrupania",
+          "Naleśniki z białym serem/szpinakiem z ricottą, marchewka i kalarepka do chrupania",
           "Woda z cytryną"
         ],
         [
-          "Kotlet mielony, jarzynka z buraków, ogórek konserwowy, ziemniaki",
+          "Eskalopki schabowe, brokuły, surówka z selera, ziemniaki",
           "Woda z cytryną"
         ],
         [
-          "Filet z łososia w sosie śmietanowo-koperkowym, mix sałat z pomidorkami daktylowymi i pestkami dyni z sosem winegret, makaron z czerwonej soczewicy",
+          "Filet z morszczuka duszony z warzywami, surówka z kiszonej kapusty, ziemniaki zapiekane",
           "Woda z cytryną"
         ]
       ]
@@ -136,19 +137,19 @@
       "rodzaj": "podwieczorek",
       "pozycje": [
         [
-          "Kisiel owocowy, chrupki kukurydziane, mix owoców, herbata owocowa"
+          "Płatki owsiane na mleku z rodzynkami i żurawiną, mix owoców, herbata owocowa"
         ],
         [
-          "Jogurt naturalny z bananem, wafle ryżowe, mix owoców, herbata owocowa"
+          "Racuchy z jabłkiem, mix owoców, herbata owocowa"
         ],
         [
-          "Chałka z masłem, mix owoców, herbata owocowa"
+          "Chrupkie pieczywo żytnie, pasta z awokado, mix owoców, herbata owocowa"
         ],
         [
-          "Krakersy, pasta brokułowa, mix owoców, herbata owocowa"
+          "Budyń waniliowy, biszkopty, mix owoców, herbata owocowa"
         ],
         [
-          "Domowe ciasto drożdżowe, mix owoców, herbata owocowa"
+          "Ciasto marchewkowe, mix owoców, herbata owocowa"
         ]
       ]
     }
