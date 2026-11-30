@@ -21,84 +21,6 @@ import { naSlug } from './plan-zajec.mjs';
 
 export const WYDARZENIA = [
   {
-    data: '2026-11-05',
-    godzina: '11.15',
-    tytul: 'Muzeum Niepodległości',
-    opis: 'Lekcja „Polska i ja” na wystawie stałej „Z orłem przez wieki”.',
-    wyjazd: '10.30',
-    ikona: 'muzeum',
-  },
-  {
-    data: '2026-11-10',
-    godzina: '11.11',
-    tytul: 'Wspólne śpiewanie hymnu',
-    opis: 'Uroczystość z okazji Dnia Niepodległości.',
-    ikona: 'flaga',
-  },
-  {
-    data: '2026-11-13',
-    godzina: '11.00',
-    tytul: 'Koncert „Chopin i przyjaciele”',
-    opis: 'Pałac Staszica, Sala Lustrzana, ul. Nowy Świat 72.',
-    wyjazd: '10.30',
-    ikona: 'muzyka',
-  },
-  {
-    data: '2026-11-16',
-    godzina: '13.30',
-    tytul: 'Spektakl „W krainie wróżek”',
-    opis: 'Teatr Kalejdoskop, w przedszkolu.',
-    ikona: 'teatr',
-  },
-  {
-    data: '2026-11-19',
-    godzina: '12.30',
-    tytul: 'Koncert „Pluszowa symfonia”',
-    opis: 'Razem z pluszowymi misiami poznamy tajemnice ciepłego i miękkiego brzmienia wiolonczeli.',
-    ikona: 'muzyka',
-  },
-  {
-    data: '2026-11-20',
-    tytul: 'Międzynarodowy Dzień Praw Dziecka',
-    opis: 'W ramach zajęć: rozmowy o prawach dziecka, zabawy i plakaty grupowe.',
-    ikona: 'prawa',
-  },
-  {
-    data: '2026-11-23',
-    godzina: '17.15',
-    tytul: 'Zebranie z rodzicami',
-    opis: 'w przedszkolu przy ul. Lotaryńskiej',
-    ikona: 'spotkanie',
-  },
-  {
-    data: '2026-11-25',
-    tytul: 'Dzień Pluszowego Misia',
-    opis: 'Dzieci przynoszą misie, zabawy i konkursy.',
-    ikona: 'mis',
-  },
-  {
-    data: '2026-11-25',
-    godzina: '17.15',
-    tytul: 'Zebranie z rodzicami',
-    opis: 'w przedszkolu przy ul. Zakopiańskiej',
-    ikona: 'spotkanie',
-  },
-  {
-    data: '2026-11-30',
-    tytul: 'Andrzejki',
-    opis: 'Tradycyjne zabawy andrzejkowe w wersji przedszkolnej.',
-    ikona: 'andrzejki',
-  },
-];
-
-/**
- * Następny miesiąc — jeszcze nie na stronie, tylko do PDF-u, który
- * przedszkole rozsyła z wyprzedzeniem:
- *   node scripts/wydarzenia-pdf.mjs --nastepny <katalog>
- * Gdy miesiąc się zmieni, ta lista przechodzi do WYDARZENIA.
- */
-export const WYDARZENIA_NASTEPNE = [
-  {
     data: '2026-12-02',
     godzina: '12.00',
     tytul: 'Teatr Kamienica: „Kreska i kropka na tropie św. Mikołaja”',
@@ -164,6 +86,14 @@ export const WYDARZENIA_NASTEPNE = [
     ikona: 'przerwa',
   },
 ];
+
+/**
+ * Następny miesiąc — jeszcze nie na stronie, tylko do PDF-u, który
+ * przedszkole rozsyła z wyprzedzeniem:
+ *   node scripts/wydarzenia-pdf.mjs --nastepny <katalog>
+ * Gdy miesiąc się zmieni, ta lista przechodzi do WYDARZENIA.
+ */
+export const WYDARZENIA_NASTEPNE = [];
 
 const MIESIACE = [
   'styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec',
