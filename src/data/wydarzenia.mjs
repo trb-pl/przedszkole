@@ -114,6 +114,13 @@ export const WYDARZENIA_NASTEPNE = [
     ikona: 'muzyka',
   },
   {
+    data: '2026-12-04',
+    godzina: '15.30',
+    tytul: 'Warsztaty świąteczne grupy „Wiewiórki” z rodzicami',
+    opis: 'w przedszkolu przy ul. Lotaryńskiej',
+    ikona: 'warsztaty',
+  },
+  {
     data: '2026-12-07',
     godzina: '14.00',
     tytul: 'Spektakl „Zima w Cynamonowej Dolinie” i Mikołaj',
