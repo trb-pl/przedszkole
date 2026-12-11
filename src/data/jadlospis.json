@@ -1,13 +1,13 @@
 {
-  "tytul": "Kolorowe Przedszkole - Jadłospis 07.12- 11.12.2026",
+  "tytul": "Kolorowe Przedszkole - Jadłospis 14.12.- 18.12.2026",
   "tydzien": {
-    "od": "2026-12-07",
-    "do": "2026-12-11"
+    "od": "2026-12-14",
+    "do": "2026-12-18"
   },
   "dni": [
     {
       "dzien": "poniedziałek",
-      "data": "2026-12-07",
+      "data": "2026-12-14",
       "alergeny": [
         1,
         3,
@@ -17,7 +17,7 @@
     },
     {
       "dzien": "wtorek",
-      "data": "2026-12-08",
+      "data": "2026-12-15",
       "alergeny": [
         1,
         3,
@@ -27,7 +27,7 @@
     },
     {
       "dzien": "środa",
-      "data": "2026-12-09",
+      "data": "2026-12-16",
       "alergeny": [
         1,
         3,
@@ -37,23 +37,24 @@
     },
     {
       "dzien": "czwartek",
-      "data": "2026-12-10",
+      "data": "2026-12-17",
       "alergeny": [
         1,
         3,
         7,
-        9
+        9,
+        11
       ]
     },
     {
       "dzien": "piątek",
-      "data": "2026-12-11",
+      "data": "2026-12-18",
       "alergeny": [
         1,
         3,
-        4,
         7,
-        9
+        9,
+        11
       ]
     }
   ],
@@ -63,23 +64,23 @@
       "rodzaj": "sniadanie",
       "pozycje": [
         [
-          "Pieczywo żytnio-razowe z masłem, jajko ugotowane na półtwardo/jajecznica, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, salami, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, serek śmietankowy, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, twarożek z rzodkiewką i szczypiorkiem",
           "Herbata z cytryną, kakao naturalne"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, szynka gotowana, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, szynka z indyka, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, ser żółty/twarożek, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, pasta jajeczna, mix warzyw",
           "Herbata z cytryną"
         ],
         [
-          "Pieczywo żytnio-razowe z masłem, polędwica drobiowa, mix warzyw",
+          "Pieczywo żytnio-razowe z masłem, szynka gotowana biała, mix warzyw",
           "Herbata z cytryną"
         ]
       ]
@@ -89,19 +90,19 @@
       "rodzaj": "zupa",
       "pozycje": [
         [
-          "Pomidorowa z ryżem, zielenina"
+          "Rosół z makaronem, zielenina"
         ],
         [
-          "Kalafiorowa, zielenina"
+          "Dyniowa z groszkiem ptysiowym, zielenina"
         ],
         [
-          "Ogórkowa, zielenina"
+          "Barszcz czerwony, zielenina"
         ],
         [
-          "Zacierkowa, zielenina"
+          "Krupnik z kaszy jęczmiennej, zielenina"
         ],
         [
-          "Krem z soczewicy, groszek ptysiowy, zielenina"
+          "Żurek z białą kiełbaską, zielenina"
         ]
       ]
     },
@@ -110,23 +111,23 @@
       "rodzaj": "obiad",
       "pozycje": [
         [
-          "Pieczone udko kurczaka, fasolka szparagowa, surówka z marchewki i jabłka, puree ziemniaczane",
+          "Filet z kurczaka duszony, brokuły, surówka z marchewki i jabłka, ziemniaki",
           "Woda z cytryną"
         ],
         [
-          "Gulasz z indyka, jarzynka z buraków, ogórek konserwowy, kasza bulgur",
+          "Kotlety mielone drobiowe, ziemniaki, surówka coleslaw",
           "Woda z cytryną"
         ],
         [
-          "Makaron orkiszowy z pesto, mix sałat z pomidorkami daktylowymi i pestkami dyni z sosem winegret, parmezan",
+          "Gulasz mięsno-warzywny, kasza pęczak, surówka z pora, ogórek kiszony",
           "Woda z cytryną"
         ],
         [
-          "Polędwiczki wieprzowe w delikatnej panierce, surówka z kapusty pekińskiej, papryki i kukurydzy, ziemniaki zapiekane",
+          "Naleśniki z serem lub szpinakiem z ricottą, marchewka i kalarepka do chrupania",
           "Woda z cytryną"
         ],
         [
-          "Paluszki rybne, surówka coleslaw, ziemniaki",
+          "Makaron z serem i truskawkami",
           "Woda z cytryną"
         ]
       ]
@@ -136,19 +137,19 @@
       "rodzaj": "podwieczorek",
       "pozycje": [
         [
-          "Kasza manna na mleku z sosem truskawkowym, mix owoców, herbata owocowa"
+          "Kasza kuskus z prażonym jabłkiem, mix owoców, herbata owocowa"
         ],
         [
-          "Bułka żytnia z miodem, mix owoców, herbata owocowa"
+          "Grahamka z miodem, mix owoców, herbata owocowa"
         ],
         [
-          "Chałka z masłem, mix owoców, herbata owocowa"
+          "Budyń waniliowy, chrupki kukurydziane, mix owoców"
         ],
         [
-          "Jogurt naturalny z bananem, chrupki kukurydziane, mix owoców, herbata owocowa"
+          "Uroczysty dla grupy „Wiewiórki”: chlebek żytni z masłem/humusem naturalnym, mix owoców, herbata owocowa"
         ],
         [
-          "Ciasto kruche z duszonymi jabłkami, mix owoców, herbata owocowa"
+          "Uroczysty dla grupy „Liski” i „Gwiazdki”: chlebek żytni z masłem/humusem naturalnym, mix owoców"
         ]
       ]
     }
